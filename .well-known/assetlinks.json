@@ -46,5 +46,41 @@
         "A5:D7:97:03:C2:05:16:14:18:C0:01:D1:1A:A4:80:AA:69:65:25:6C:F2:13:F2:DF:26:6B:8F:1F:19:82:99:5A"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rylanevans.hockeysimplestats",
+      "sha256_cert_fingerprints": [
+        "90:85:D4:1B:D9:A9:B5:E9:45:9A:56:11:E5:18:09:C8:B5:5A:19:31:03:40:26:08:BC:26:1B:23:2E:37:CB:04"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rylanevans.volleyballsimplestats",
+      "sha256_cert_fingerprints": [
+        "5F:C7:B1:FE:CD:BB:E6:10:D1:7E:BB:8F:01:DA:5B:CE:42:16:8C:2F:94:FC:F8:6D:BC:57:F0:A8:E2:46:EE:0B"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rylanevans.baseballsimplestats",
+      "sha256_cert_fingerprints": [
+        "F6:E7:35:17:69:7A:A3:03:0F:45:C2:D1:28:13:DF:4A:A0:F0:0A:29:9C:4F:15:6D:17:93:24:2A:31:52:70:5A"
+      ]
+    }
   }
 ]
