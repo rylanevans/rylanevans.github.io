@@ -36,6 +36,57 @@
             "comment": "Football Simple Stats - WinWinKit claim code"
           }
         ]
+      },
+      {
+        "appIDs": ["LQ68SSX4F2.com.rylanevans.HockeySimpleStats"],
+        "components": [
+          {
+            "/": "/hockey/claim-code",
+            "comment": "Hockey Simple Stats - WinWinKit claim code"
+          },
+          {
+            "/": "/hockey/join",
+            "comment": "Hockey Simple Stats - Player or Team invite"
+          },
+          {
+            "/": "/hockey/live",
+            "comment": "Hockey Simple Stats - Live Events"
+          }
+        ]
+      },
+      {
+        "appIDs": ["LQ68SSX4F2.com.rylanevans.VolleyballSimpleStats"],
+        "components": [
+          {
+            "/": "/volleyball/claim-code",
+            "comment": "Volleyball Simple Stats - WinWinKit claim code"
+          },
+          {
+            "/": "/volleyball/join",
+            "comment": "Volleyball Simple Stats - Player or Team invite"
+          },
+          {
+            "/": "/volleyball/live",
+            "comment": "Volleyball Simple Stats - Live Events"
+          }
+        ]
+      },
+      {
+        "appIDs": ["LQ68SSX4F2.com.rylanevans.BaseballSimpleStats"],
+        "components": [
+          {
+            "/": "/baseball/claim-code",
+            "comment": "Baseball Simple Stats - WinWinKit claim code"
+          },
+          {
+            "/": "/baseball/join",
+            "comment": "Baseball Simple Stats - Player or Team invite"
+          },
+          {
+            "/": "/baseball/live",
+            "comment": "Baseball Simple Stats - Live Events"
+          }
+        ]
       }
     ]
   }
